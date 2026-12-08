@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HASHIR — Personal Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Hashir — MERN Stack Developer, Software Builder, and AI Automation Builder based in Hyderabad, Pakistan."
+    />
+    <meta property="og:title" content="HASHIR — Personal Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio of Hashir — MERN Stack Developer, Software Builder, and AI Automation Builder based in Hyderabad, Pakistan."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#060607" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('hashir_atelier_theme_v9');
+          var theme = saved === 'bw' ? 'bw' : 'golden';
+          document.documentElement.dataset.theme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'golden' ? '#060607' : '#0C0D0E');
+        } catch (e) {
+          document.documentElement.dataset.theme = 'golden';
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-canvas-ink text-ink antialiased selection:bg-accent selection:text-accent-contrast relative overflow-x-hidden transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
